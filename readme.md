@@ -16,7 +16,7 @@ Gabriel Melo Ambrosio              | 425107361 | Responsavel pelo desenvolviment
 Geovana Letícia Vasconcelos Santos | 425106176 | responsavel por todas as entregas de rascunhos | <https://github.com/GihLeh>
 Guilherme da Silva Almeida         | 425103423 | Responsavel pelo GitHub                        | <https://github.com/Geazinhu>
 João Gabriel Campos Ferreira       | 425106302 | Responsavel por gravar o vídeo e apresentação  | <https://github.com/jgcf9>
-João Vitor Vieira de Andrade       | 425104874 | Responsavel pelo design                        | <https://github.com/Jooaozinho5>
+João Vitor Vieira de Andrade       | 425104874 | Responsavel pelo design                        | <https://github.com/JooaoAndrade10>
 José Lucas dos Santos Eustáquio    | 425102057 | Responsavel pelo design                        | <https://github.com/lucs-mochi>
 Julia Lima Monteiro                | 425106386 | Responsavel por gravar o vídeo e apresentação  | <https://github.com/jujuti>
 Raissa Vitória Melo Correia        | 425103333 | Responsavel pelo relatorio escrito do projeto  | <https://github.com/raissa1509>
